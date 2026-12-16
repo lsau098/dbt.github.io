@@ -1,0 +1,785 @@
+/*Color Palettes
+Light mode (default/root):
+Background and header color: #FEFAE0
+Text and table text color: #29332A
+Border and soft border color: #D5DEC6
+Surface color: #FFFDF5
+Heading and table header color: #405738
+Table row color: #EFF2E5
+Navigation button color: #B9CA88
+
+Dark mode:
+Background color: #181818
+Text and table text color: #F5F5F5
+Header color: #292929
+Border and soft border: #495347
+Surface: #252925
+Heading: #C5D99C
+Table header: #405738
+Table row: #303830
+Navigation button color: #B9CA88 */
+
+/*Citations 
+The DBT Skills Workbook Second Edition Citation: McKay, M., Wood, J. C., & Brantley, J. (2019). The Dialectical Behavior Therapy Skills Workbook: Practical DBT exercises for learning mindfulness, interpersonal effectiveness, emotion regulation, and distress tolerance. New Harbinger Publications, Inc. 
+The In-text Citation: (McKay et al., 2019)
+DBT Skills Training Handouts and Worksheets Citation: Linehan, M. (2015). DBT Skills Training Handouts and Worksheets (Second). The Guilford Press. 
+The In-text Citation: (Linehan, 2015)
+*/
+
+/*Image Attribution
+Dancing png - <a href='https://pngtree.com/freepng/joyful-woman-dancing-in-a-blue-dress_23191656.html'>png image from pngtree.com/</a>
+Hugging self - <a href='https://pngtree.com/freepng/a-person-with-dark-skin-and-curly-hair-embraces-themselves-closed-eyes-gentle-smile-wearing-yellow-t-shirt-blue-jeans_23197107.html'>png image from pngtree.com/</a>
+*/
+
+/*Google Fonts import*/
+@import url('https://fonts.googleapis.com/css2?family=Coiny&family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Handlee&family=Indie+Flower&family=Quicksand:wght@300..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+/*Light mode (default)*/
+:root{
+    --bg-color: #FEFAE0;
+    --text-color: #29332A;
+    --header-color: #FEFAE0;
+    --border-color: #D5DEC6;
+    --surface: #FFFDF5;
+    --heading: #405738;
+    --table-text: #29332A;
+    --table-header: #405738;
+    --table-row: #EFF2E5;
+    --soft-border: #D5DEC6;
+    --nav-button: #B9CA88;
+}
+
+/*Dark mode*/
+.dark-mode{
+    --bg-color: #181818;
+    --text-color: #F5F5F5;
+    --header-color: #292929;
+    --border-color: #495347;
+    --surface: #252925;
+    --heading: #C5D99C;
+    --table-text: #F5F5F5;
+    --table-header: #405738;
+    --table-row: #303830;
+    --soft-border: #495347;
+    --nav-button: #B9CA88;
+}
+
+/*header styling*/
+header{
+    font-family:"Google Sans", sans-serif;
+    font-size:x-large;
+    text-align: center;
+    color: var(--text-color);
+    background-color: var(--header-color);
+    padding: 30px 20px;
+}
+
+/*body styling*/
+body{
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    margin:0;
+    font-family: Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+
+/*DBT Check In and Knowledge Check In Styling*/
+.check-in,
+.check {
+    max-width:500px;
+    margin: 20px auto;
+    padding:25px;
+    border-radius: 12px;
+    background-color: var(--bg-color);
+}
+.check-in fieldset,
+.check fieldset{
+    border:1px solid var(--border-color);
+    padding:15px;
+    margin-bottom:20px;
+}
+.check-in select,
+.check-in textarea,
+.check select{
+    width:100%;
+    padding:10px;
+    margin:10px 0 20px;
+    box-sizing: border-box;
+}
+.check-in textarea{
+    min-height:120px;
+    resize:vertical;
+}
+.check-in button,
+.check button{
+    padding:12px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor:pointer;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+main {
+    width: 92%;
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 0;
+}
+
+header {
+    padding: 30px 20px;
+    text-align: center;
+}
+
+main section {
+    background-color: var(--surface);
+    border: 1px solid var(--soft-border);
+    border-radius: 18px;
+    padding: 30px;
+    margin: 25px 0;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+main section:empty {
+    display: none;
+}
+
+/* Headings and paragraphs */
+
+h1 {
+    font-size: clamp(30px, 5vw, 44px);
+    color: var(--heading);
+    line-height: 1.3;
+}
+
+h2 {
+    color: var(--heading);
+    font-size: 30px;
+    text-align: center;
+    margin: 0 0 25px;
+}
+
+h3 {
+    color: var(--heading);
+    font-size: 23px;
+    text-align: center;
+    margin: 30px 0 15px;
+}
+
+p {
+    font-size: 17px;
+    line-height: 1.8;
+    margin: 18px 0;
+    padding: 0;
+}
+
+/* Navigation */
+
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    padding: 15px;
+    margin: 0;
+    list-style: none;
+}
+
+nav li {
+    margin: 0;
+    padding: 0;
+}
+
+nav a,
+nav button {
+    display: inline-block;
+    background-color: var(--nav-button);
+    color: #29332A;
+    border: none;
+    border-radius: 10px;
+    padding: 12px 20px;
+    font-size: 15px;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+nav a:hover,
+nav button:hover {
+    background-color: #D3DFAF;
+}
+
+/* Tables */
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+    margin: 30px auto;
+}
+
+table {
+    width: 100%;
+    margin: 0 auto;
+    border-collapse: separate;
+    border-spacing: 0;
+    border: 1px solid var(--soft-border);
+    border-radius: 12px;
+    background-color: var(--surface);
+    overflow: hidden;
+    color: var(--table-text);
+    box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+}
+
+caption {
+    caption-side: top;
+    color: var(--heading);
+    font-size: 21px;
+    font-weight: bold;
+    text-align: left;
+    padding: 15px 0;
+}
+
+th {
+    background-color: var(--table-header);
+    color: white;
+    text-align: left;
+    font-size: 16px;
+    padding: 16px 20px;
+    border: none;
+}
+
+td {
+    padding: 18px 20px;
+    font-size: 16px;
+    line-height: 1.7;
+    text-align: left;
+    vertical-align: top;
+    border: none;
+    border-bottom: 1px solid var(--soft-border);
+    overflow-wrap: anywhere;
+}
+
+td:first-child {
+    width: 30%;
+    font-weight: bold;
+    color: var(--heading);
+}
+
+tbody tr:nth-child(even) td {
+    background-color: var(--table-row);
+}
+
+tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* Responsive YouTube videos */
+
+.video-flex {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit, minmax(min(100%, 340px), 1fr)
+    );
+    align-items: center;
+    justify-items: center;
+    gap: 22px;
+    width: 100%;
+    margin: 30px auto;
+}
+
+.video-flex iframe {
+    display: block;
+    width: 100%;
+    max-width: 680px;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    border: none;
+    border-radius: 14px;
+    margin: 0;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.12);
+}
+
+/* Images */
+
+main img {
+    display: block;
+    float: none;
+    width: auto;
+    max-width: min(100%, 350px);
+    height: auto;
+    margin: 25px auto;
+    object-fit: contain;
+}
+
+main img.illustration {
+    width: 250px;
+    max-width: 100%;
+    height: auto;
+}
+
+/* DBT Check-in form */
+
+#dbtForm {
+    max-width: 650px;
+    margin: 25px auto;
+}
+
+fieldset {
+    border: 1px solid var(--soft-border);
+    border-radius: 14px;
+    padding: 24px;
+    background-color: var(--table-row);
+    min-width: 0;
+}
+
+legend {
+    color: var(--heading);
+    font-size: 20px;
+    font-weight: bold;
+    padding: 0 10px;
+}
+
+#dbtForm ol {
+    list-style: none;
+    padding: 0;
+}
+
+#dbtForm li {
+    margin: 10px 0;
+}
+
+input[type="radio"] {
+    accent-color: #405738;
+    margin-right: 10px;
+}
+
+textarea,
+input[type="text"] {
+    background-color: var(--surface);
+    color: var(--table-text);
+    font: inherit;
+    border: 1px solid var(--soft-border);
+    border-radius: 8px;
+    padding: 12px;
+    max-width: 100%;
+}
+
+textarea {
+    display: block;
+    width: 100%;
+    margin: 12px 0;
+    resize: vertical;
+}
+
+button[type="submit"] {
+    background-color: #405738;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 12px 25px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* Footer */
+
+footer {
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: 40px;
+    background-color: var(--table-row);
+}
+
+footer p {
+    font-size: 14px;
+}
+
+/* Keyboard accessibility */
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid var(--heading);
+    outline-offset: 4px;
+}
+
+/* Self-Soothe kit */
+
+.soothe-kit {
+    background-color: var(--table-row);
+    border: 1px solid var(--soft-border);
+    border-radius: 16px;
+    padding: 25px;
+    margin: 30px auto;
+    max-width: 850px;
+}
+
+.soothe-kit h3 {
+    margin-top: 0;
+    color: var(--heading);
+}
+
+.soothe-kit li {
+    margin: 12px 0;
+}
+
+.soothe-kit strong {
+    color: var(--heading);
+}
+
+/* DBT Skills Styling */
+.skill-intro {
+    text-align: center;
+    font-style: italic;
+    color: var(--heading);
+    margin: 25px 0;
+}
+
+.skill-overview {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit, minmax(min(100%, 110px), 1fr)
+    );
+    gap: 12px;
+    margin: 30px 0;
+}
+
+.skill-letter {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 20px 12px;
+    border-radius: 14px;
+    background-color: var(--nav-button);
+    color: #29332A;
+    text-align: center;
+    text-decoration: none;
+    transition: transform 0.2s,
+                background-color 0.2s;
+}
+
+.skill-letter strong {
+    font-size: 44px;
+    line-height: 1;
+}
+
+.skill-letter span {
+    font-size: 15px;
+    font-weight: bold;
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+}
+
+.skill-letter:hover {
+    transform: translateY(-4px);
+    background-color: #D3DFAF;
+}
+
+.skill-card {
+    border: 1px solid var(--soft-border);
+    background-color: var(--surface);
+    border-radius: 16px;
+    overflow: hidden;
+    margin: 30px 0;
+    scroll-margin-top: 25px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+}
+
+/* Skill card headings */
+
+.skill-card h3 {
+    background-color: var(--table-header);
+    color: white;
+    text-align: left;
+    font-size: 24px;
+    padding: 20px 25px;
+    margin: 0;
+}
+
+/* Skill card content */
+
+.skill-content {
+    padding: 100px;
+}
+
+.skill-content > p:first-child {
+    margin-top: 0;
+}
+
+.skill-content h4 {
+    color: var(--heading);
+    font-size: 19px;
+    margin: 25px 0 12px;
+}
+
+.skill-content ul,
+.skill-content ol {
+    padding-left: 25px;
+}
+
+.skill-content li {
+    margin: 10px 0;
+    line-height: 1.7;
+}
+
+.skill-content li::marker {
+    color: var(--heading);
+}
+
+/* Side-by-side text and illustration */
+
+.skill-split {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    align-items: center;
+    gap: 25px;
+}
+
+.skill-split img.illustration {
+    width: 220px;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+}
+
+/* Paced breathing display */
+
+.breathing-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin: 25px 0;
+}
+
+/* Box breathing display */
+
+.box-breathing {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin: 25px 0;
+}
+
+/* Individual breathing steps */
+
+.breath-step {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 25px 10px;
+    background-color: var(--table-row);
+    color: var(--heading);
+    border: 1px solid var(--soft-border);
+    border-radius: 14px;
+    text-align: center;
+}
+
+.breath-step strong {
+    font-size: 48px;
+    line-height: 1.3;
+}
+
+.breath-step span {
+    font-size: 15px;
+    font-weight: bold;
+}
+
+/* Video captions */
+
+.video-caption {
+    text-align: center;
+    font-style: italic;
+    font-size: 14px;
+}
+
+.video-caption a {
+    display: block;
+    color: var(--heading);
+}
+
+/* Helpful reminders */
+
+.skill-note {
+    background-color: var(--table-row);
+    border-left: 4px solid var(--heading);
+    border-radius: 8px;
+    padding: 20px;
+    margin-top: 25px;
+}
+
+.skill-note h4 {
+    margin-top: 0;
+}
+
+.skill-note p {
+    margin-bottom: 0;
+}
+
+/* Safety information */
+
+.skill-safety {
+    background-color: var(--table-row);
+    border-left: 4px solid var(--heading);
+    border-radius: 8px;
+    padding: 18px;
+    font-size: 15px;
+}
+
+/* Numbered steps */
+
+.skill-content .numbered-steps {
+    list-style: none;
+    counter-reset: relaxation;
+    padding: 0;
+}
+
+.numbered-steps li {
+    counter-increment: relaxation;
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 12px 0;
+}
+
+.numbered-steps li::before {
+    content: counter(relaxation);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background-color: var(--nav-button);
+    color: #29332A;
+    font-weight: bold;
+}
+
+/* Dark mode */
+
+.dark-mode .skill-letter,
+.dark-mode .skill-card h3 {
+    background-color: var(--table-row);
+    color: var(--heading);
+}
+
+.dark-mode .skill-letter:hover {
+    background-color: var(--soft-border);
+}
+
+.dark-mode .numbered-steps li::before {
+    background-color: var(--table-row);
+    color: var(--heading);
+}
+
+/* Mobile formatting*/
+
+@media (max-width: 600px) {
+
+    .skill-overview {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .skill-card h3 {
+        font-size: 20px;
+        padding: 16px;
+    }
+
+    .skill-content {
+        padding: 16px;
+    }
+
+    .skill-split {
+        grid-template-columns: 1fr;
+    }
+
+    .box-breathing {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .breath-step strong {
+        font-size: 36px;
+    }
+
+    .skill-letter strong {
+        font-size: 36px;
+    }
+
+    .skill-letter span {
+        font-size: 14px;
+    }
+
+    .skill-note {
+        padding: 16px;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .skill-letter {
+        transition: none;
+    }
+
+    .skill-letter:hover {
+        transform: none;
+    }
+}
+
+@media (max-width: 600px) {
+
+    main {
+        width: 94%;
+    }
+
+    main section {
+        padding: 18px;
+        border-radius: 12px;
+    }
+
+    h2 {
+        font-size: 25px;
+    }
+
+    p {
+        font-size: 16px;
+    }
+
+    th, td {
+        font-size: 14px;
+        padding: 12px 10px;
+    }
+
+    table {
+        min-width: 340px;
+    }
+
+    caption {
+        font-size: 18px;
+    }
+
+    nav ul {
+        gap: 8px;
+    }
+
+    nav a,
+    nav button {
+        font-size: 14px;
+        padding: 10px 14px;
+    }
+
+    .video-flex {
+        grid-template-columns: 1fr;
+    }
+
+}
